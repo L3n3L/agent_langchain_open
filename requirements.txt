@@ -1,0 +1,25 @@
+# LangChain Agent 项目依赖
+
+# 核心框架
+langchain>=0.1.0
+langchain-core>=0.1.0
+langchain-community>=0.0.10
+
+# LLM 调用
+openai>=1.0.0
+
+# 向量数据库
+chromadb>=0.4.0
+
+# 搜索
+duckduckgo-search>=4.0.0
+
+# PDF 解析
+pdfplumber>=0.10.0
+
+# 环境变量管理
+python-dotenv>=1.0.0
+
+# 其他
+requests>=2.28.0
+tiktoken>=0.5.0
